@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mano_manfroi",
+    "nome": "Mano Manfroi",
+    "bairro": "Vila Nova / São Miguel / Pinheirinho",
+    "ativo": true,
+    "site_promocoes": null,
+    "whatsapp": null
+  },
+  {
+    "id": "super_vipi",
+    "nome": "Super VIPI",
+    "bairro": "Centro",
+    "ativo": true,
+    "site_promocoes": null,
+    "whatsapp": null
+  },
+  {
+    "id": "italo",
+    "nome": "Ítalo Supermercados",
+    "bairro": "Centro / Pinheirinho",
+    "ativo": true,
+    "site_promocoes": null,
+    "whatsapp": null
+  },
+  {
+    "id": "brazao",
+    "nome": "Brazão Supermercado",
+    "bairro": "Av. Luiz Antônio Faedo",
+    "ativo": true,
+    "site_promocoes": null,
+    "whatsapp": null
+  }
+]

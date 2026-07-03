@@ -1,0 +1,18 @@
+# PriceHunter - Dependências
+# Instale com: pip install -r requirements.txt
+
+# Bot Telegram
+python-telegram-bot==20.7
+
+# Claude API
+anthropic>=0.25.0
+
+# HTTP assíncrono
+httpx==0.26.0
+
+# HTML parsing (extração de texto das páginas)
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Variáveis de ambiente
+python-dotenv==1.0.1
